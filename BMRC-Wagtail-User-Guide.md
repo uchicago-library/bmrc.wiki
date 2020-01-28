@@ -3,12 +3,15 @@
 
 ## Standard Page Modules
 
+## Searches & Forms
+### Member Collection Search
+**Page type:** Member Collection Index Page
 
-## Contact Form
-
+### Contact Form
+Page type:
 
 ## Footer
-_Settings > Footer Settings_
+Page type: Not a page. Go to _Settings > Footer Settings_
 
 The footer social media links, other links, and text are all controlled via the "Settings" in Wagtail. You can access settings in the Admin's sidebar. There are url fields for social media icons. Footer links are hyperlinked text.
 
