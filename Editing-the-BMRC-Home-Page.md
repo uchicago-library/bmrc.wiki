@@ -3,10 +3,10 @@ Displays a rotating carousel of images at the top of page.
 - Limited to 3 items. To add a carousel item, click the "+ Add Image" button
 - You can change the order the images with the up and down arrows
 
-**Carousel Image:** Choose an image from the Wagtail image collection or upload one of your own.
-**Carousel Text:** Text that is positioned to the right of the image.
-**Button Link:** (Optional) Where you want a button to lead
-**Button Label:** (Optional) What you want the button to say
+- **Carousel Image:** Choose an image from the Wagtail image collection or upload one of your own.
+- **Carousel Text:** Text that is positioned to the right of the image.
+- **Button Link:** (Optional) Where you want a button to lead
+- **Button Label:** (Optional) What you want the button to say
 
 ## Body
 ### Rich Text
