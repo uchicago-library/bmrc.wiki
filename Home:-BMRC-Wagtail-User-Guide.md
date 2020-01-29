@@ -4,6 +4,11 @@ You can login, using your CNET, at [bmrc.lib.uchicago.edu/admin](https://bmrc.li
 ## Web Pages
 This will take you to the dashboard. You can navigate through the pages my clicking the "[ # ] Pages" icon at the top of the page. This icon will show the number of current pages in your site.
 
+## Page Types
+This documentation leads you through the modules available on each page type. Please use the side navigation in the user guide to go the page type you need.
+
+## Site Map
+_Page types not specified are **Standard Pages**_
 - Home page
     - Search Member Collections _(Search Page)_
     - News _(News Index Page)_
