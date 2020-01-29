@@ -1,4 +1,5 @@
 ## Image Block
+There is no need to upload different images for thumbnails or main content. Wagtail will take care of all resizing and cropping for each use case.
 ### Adding Image
 1. Click "Choose Image"
 2. Either select one from the image collection or click the tab "Upload" to upload a new one.
