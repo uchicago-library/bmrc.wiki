@@ -12,27 +12,14 @@ Story title. Also pushed to the News index page and the BMRC homepage (news feed
 
 ### Lead Image
 The lead image is used on the News index page, News story page (floated left of text), and the BMRC homepage (news feed module).
-#### Adding Image
-1. Click "Choose Image"
-2. Either select one from the image collection or click the tab "Upload" to upload a new one.
-3. Title is used as the image alt text and is also how you can search for the image within Wagtail.
-4. Choose your file. If you do not populate "Title" it will automatically insert the file name.
-5. Choose "News" for the collection
-6. Add any tags that will help you find this image, if needed, later
-7. Click "upload"
-
-#### Editing or Replacing Image
-1. Click "Change Image" or "Edit This Image"
-2. Change image will lead you through the same steps as when you add an image.
-3. Editing the image allows you to replace the image with a new one, replacing every instance of the image on the website.
-4. When editing image, click the "Choose file" under the "Change Image File" area to replace the image with something different.
-5. Click Save.
+#### Adding & Editing Lead Image
+View the [Image Block Section](https://github.com/uchicago-library/bmrc/wiki/Images,-Links,-&-Documents#image-block) in Images, Links, & Documents.
 
 ### Excerpt
 A quick lead-in or summary of the story. This will show up on the News index page and the BMRC homepage (news feed module). Excerpt is not shown in the News story page.
 
 ### Body
-Has all the same modules of the Standard Page
+Has all the same modules of the Standard Page; see the [Body Section](https://github.com/uchicago-library/bmrc/wiki/Standard-Pages/_edit#body-fields) from the Standard Page documentation.
 
 ### Story Date
 Defaults to the date the page was created. If you are scheduling a future news story, select the date you expect to publish the story. The story order displayed on the News Index Page and BMRC homepage is determined by story date.
