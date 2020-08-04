@@ -1,5 +1,16 @@
 ## Image Block
 There is no need to upload different images for thumbnails or main content. Wagtail will take care of all resizing and cropping for each use case.
+
+There are three fields in Image Block:
+* **Image**
+You can update the image with "Edit this Image" or replace the image altogether with "Change Image." To add a new image, see "Adding Image" below for more info.
+* **Caption**
+Information or detail about the image
+* **Alignment**
+Wrap the image left, right, or extend full across the page.
+
+_Note: Alternate text, text for persons who use screen readers (ADA compliance), is auto populated with the Image Title. This is the title you give images when you uploaded the image. You can edit the title by selecting the image in the edit view of the page and clicking the "Edit this Image" button._ 
+
 ### Adding Image
 1. Click "Choose Image"
 2. Either select one from the image collection or click the tab "Upload" to upload a new one.
