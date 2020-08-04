@@ -26,6 +26,13 @@ A field where you can use:
 - Undo
 - Redo
 
+### Text Column
+Ability to create to rich text blocks side by side to create columns.
+- After you click "Text Column," Click on "New Column." Use this like any other rich text field.
+- To add a new column, click the plus sign above or below. You can rearrange the order of the columns by clicking the up or down arrows on each "New Column" box.
+- Recommend to use two columns for best reading line length. Do not use more than three columns.
+- In mobile view, column blocks stack below each other in one column.
+
 ### Image Block
 View the [Image Block Section](https://github.com/uchicago-library/bmrc/wiki/Images,-Links,-&-Documents#image-block) in Images, Links, & Documents.
 
