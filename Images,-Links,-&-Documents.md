@@ -27,6 +27,15 @@ _Note: Alternate text, text for persons who use screen readers (ADA compliance),
 4. When editing image, click the "Choose file" under the "Change Image File" area to replace the image with something different.
 5. Click Save.
 
+## Bulk Image Loading
+
+You can batch load images by going to "Images" on the left sidebar in Wagtail's admin view.
+
+1. Click the "+ Add Images" button on the top right of the page
+2. From here you can drag and drop all of your images OR upload all the images with the "+ Or choose from your computer" button.
+3. (Optional) Choose a related collection name from the drop down for collections
+4. (Optional) Add any tags to help you find or group like images in the future
+5. Click update for each image item
 
 ## Links
 There are three types of hyperlinks in Wagtail text:
